@@ -1,7 +1,7 @@
-# Beginner HTML (HyperText Markup Language) site scripted
+# beginner-html-site-scripted
 
-A simple one page website created to help complete beginners learn HTML basics, which in this repo has also had some script added to help beginners learn JavaScript basics. The scripting is explained over the course of the [JavaScript basics](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics) course. 
+This is a basic one-page website with dynamic scripting behavior applied to help beginners learn the fundamentals of JavaScript ([run the example live](https://mdn.github.io/beginner-html-site-scripted/)). You can build up this example by following our [JavaScript: Adding interactivity](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity) tutorial.
 
-## Live site
+Also see our [Dynamic scripting with JavaScript](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting) module for more information on JavaScript basics.
 
-[Run the example live](https://mdn.github.io/beginner-html-site-scripted/).
+Please DO NOT file issues on this repo or open pull requests to edit it, even to practice editing on GitHub. We need to keep this content synchronized with the corresponding tutorial. If you find a problem, open an issue about it on [MDN's content repository](https://github.com/mdn/content).
